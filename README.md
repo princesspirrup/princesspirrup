@@ -11,7 +11,7 @@
 <p align="center">
 <img width="20" height="20" <img width="20" height="20" alt="1573115774405574736 (1)" src="https://github.com/user-attachments/assets/c07fd5e8-bbb2-490f-971d-a40ffb96719b" /> gay transsexual demonkin , taken
 <p align="center">
-666teen soon 𖤐 december birthday
+666teen 𖤐 i love my boyfriend!
 </p>
 <p align="center">
 i block freely dont take it personally.. ♡
