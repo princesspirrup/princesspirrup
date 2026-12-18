@@ -6,15 +6,15 @@
 <img width="410" height="240" alt="temp_image_B8C75508-D0B3-414A-B4EB-BFDDF39DFB02" src="https://github.com/user-attachments/assets/168488f4-3ce1-4c9c-ac0c-a7d9f17f5928" />
   </p>
 <p align="center">
-<ins>hp & sp</ins> pip fullfic 𐕣 kintwins oti!
+<ins>hellpark</ins> pip fullfic 𐕣 kintwins oti!
 </p>
 <p align="center">
-<img width="20" height="20" <img width="20" height="20" alt="1573115774405574736 (1)" src="https://github.com/user-attachments/assets/c07fd5e8-bbb2-490f-971d-a40ffb96719b" /> gay transsexual demon boy
+<img width="20" height="20" <img width="20" height="20" alt="1573115774405574736 (1)" src="https://github.com/user-attachments/assets/c07fd5e8-bbb2-490f-971d-a40ffb96719b" /> gay transsexual demon boy pip
 <p align="center">
 666teen 𖤐 i love my boyfriend!
 </p>
 <p align="center">
-i block freely dont take it personally.. ♡
+south park pip fictionkin
 </p>
 <p align="center">
 i love making friends! all positive int ok! <img width="20" height="20" alt="1573115810799419483" src="https://github.com/user-attachments/assets/b75f3abb-ac0a-4b17-9767-eb88f249080e" />
