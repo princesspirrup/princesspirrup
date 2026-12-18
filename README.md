@@ -14,7 +14,7 @@
 666teen 𖤐 i love my boyfriend!
 </p>
 <p align="center">
-south park pip fictionkin
+south park pip fictionkin, ask for list
 </p>
 <p align="center">
 i love making friends! all positive int ok! <img width="20" height="20" alt="1573115810799419483" src="https://github.com/user-attachments/assets/b75f3abb-ac0a-4b17-9767-eb88f249080e" />
